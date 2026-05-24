@@ -1,0 +1,13 @@
+com/company/inventory/category/CategoryService.class
+com/company/inventory/product/model/Product.class
+com/company/inventory/HomeController.class
+com/company/inventory/product/ProductService.class
+com/company/inventory/product/validator/ProductValidator.class
+com/company/inventory/config/WebConfig.class
+com/company/inventory/product/ProductController.class
+com/company/inventory/product/ProductRepository.class
+com/company/inventory/category/model/Category.class
+com/company/inventory/InventoryApiApplication.class
+com/company/inventory/product/ProductMapper.class
+com/company/inventory/category/CategoryController.class
+com/company/inventory/product/model/ProductDTO.class
